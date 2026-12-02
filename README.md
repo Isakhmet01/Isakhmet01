@@ -11,7 +11,7 @@
 
 ## 🚀 About Me
 
-I am a 2nd-year IT student at **Kazakh-British Technical University (KBTU)** with a strong interest in backend development, AI, and Data Science.
+I am a 3rd-year IT student at **Kazakh-British Technical University (KBTU)** with a strong interest in backend development, AI, and Data Science.
 
 I enjoy building practical applications, working with databases, designing APIs, and understanding how real software systems work.
 
